@@ -1,0 +1,55 @@
+# Compiled binaries & executables
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.dSYM/
+
+# Compiled object & dependency files
+*.o
+*.obj
+*.d
+*.gch
+*.pch
+
+# Static & shared libraries / DLLs
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exp
+
+# Build output directories
+build/
+out/
+bin/
+dist/
+cmake-build-*/
+
+# CMake generated files (hand-written Makefiles are still tracked)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+install_manifest.txt
+
+# VS Code workspace settings
+# Ignored by default to avoid machine-specific paths in Git.
+# To share project-wide build/debug configs later, uncomment the lines below:
+.vscode/
+# !.vscode/tasks.json
+# !.vscode/launch.json
+
+# OS & editor temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+*.bak
+*.log
